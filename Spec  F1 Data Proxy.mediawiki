@@ -5,15 +5,15 @@ This specification will be implemented with Swagger soon.
 Until then here are some example responses for Release 0.0.1:
 
 Request:
-GET http://ergast.com/api/f1/2014/circuits/silverstone.json
+    GET http://ergast.com/api/f1/2014/circuits/silverstone.json
 
 Response:
-    {
-       "MRData":
-       {
-           "xmlns": "http://ergast.com/mrd/1.4",
-           "series": "f1",
-           "url": "http://ergast.com/api/f1/2014/circuits/silverstone.json",
+     {
+        "MRData":
+        {
+            "xmlns": "http://ergast.com/mrd/1.4",
+            "series": "f1",
+            "url": "http://ergast.com/api/f1/2014/circuits/silverstone.json",
            "limit": "30",
            "offset": "0",
            "total": "1",
@@ -38,10 +38,10 @@ Response:
                ]
            }
        }
-    }
+     }
 
 Request:
-GET http://ergast.com/api/f1/2014/drivers/hamilton.json
+     GET http://ergast.com/api/f1/2014/drivers/hamilton.json
 
 Response:
     {
@@ -75,7 +75,7 @@ Response:
     }
 
 Request:
-GET http://ergast.com/api/f1/2014/circuits/silverstone/drivers/hamilton/results.json
+     GET http://ergast.com/api/f1/2014/circuits/silverstone/drivers/hamilton/results.json
 
 Response:
     {
